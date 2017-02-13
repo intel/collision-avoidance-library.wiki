@@ -1,13 +1,13 @@
 # Overview
 
-Collision Avoidance Library is a framework for testing and benchmark collision avoidance strategies for drones in general.
+Collision Avoidance Library is a framework for testing and benchmark collision avoidance strategies for drones in general. It provides the infrastructure for the development and testing of new collision detection and collision avoidance algorithms, along with some base implementations that can be used in combination for testing and validation. Besides the main library, the project is also provides and automated test environment and tools for running the detection and avoidance implementations.
 
-# Library Main Components
-
-## Avoidance
-
-## Detectors
-
-## Sensors
-
-## Vehicles
+* [Quickstart Guide] (Quickstart)
+* [Code Structure] (Structure)
+* [Avoidance] (Avoidance)
+* [Detectors] (Detectors)
+* [Samples] (Samples)
+* [Sensors] (Sensors)
+* [Testbed] (Testbed)
+* [Tools] (Tools)
+* [Vehicles] (Vehicles)
