@@ -104,6 +104,6 @@ Generic code structures.
 This is where the implementations of vehicles are. Right now the only supported vehicle is the QuadCopter. Despite the name, it applies for Multicopters in general. Each pair of `.cc/.hh` files provide a different vehicle implementation. The available vehicles are:
 
 * **Gazebo QuadCopter** : Use gazebo to simulate the vehicle
-* **Mav QuadCopter** : Communicates to a MAVLink Vahicle
+* **Mav QuadCopter** : Communicates to a MAVLink Vehicle
 
 For more information about vehicles, check [Vehicles] (Vehicles.md)
