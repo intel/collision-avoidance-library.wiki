@@ -22,7 +22,7 @@ This is where the implementations for obstacle avoidance algorithms are. Each pa
 * **Quadcopter Stop Avoidance**
 * **Quadcopter VFF Avoidance**
 
-All algorithms in this folder provide a specialization of the class `CollisionAvoidanceStrategy`. For more details on the provided algorithms, check [Avoidance] (Avoidance.md).
+All algorithms in this folder provide a specialization of the class `CollisionAvoidanceStrategy`. For more details on the provided algorithms, check [[Avoidance]].
 
 ## cmake
 
@@ -45,7 +45,7 @@ This is where the implementations for obstacle detection algorithms are. Each pa
 * **Depth Image Simple Detector**
 * **Depth Image Straight Line Detector**
 
-All algorithms in this folder provide a specialization of the class `Detector`. For more details on the provided algorithms, check [Detectors] (Detectors.md).
+All algorithms in this folder provide a specialization of the class `Detector`. For more details on the provided algorithms, check [[Detectors]].
 
 ## modules
 
@@ -63,7 +63,7 @@ This is where the project code samples are. Those are intended as reference for 
 * **simple.cc** : Basic library usage.
 * **polarhist_test.cc** : Simple sample that shows how to use Depth Image Polar Histogram Detector.
 
-For more information about the samples, check [Samples] (Samples.md)
+For more information about the samples, check [[Samples]].
 
 ## sensors
 
@@ -72,7 +72,7 @@ This is where the functional implementations of sensors are. Right now the only 
 * **Gazebo Realsense Camera**
 * **Realsense Camera**
 
-For details about the sensors, check [Sensors] (Sensors.md)
+For details about the sensors, check [[Sensors]].
 
 ## simulation
 
@@ -80,7 +80,7 @@ Most files in this directory are associated with Gazebo Realsense submodule and 
 
 ## testbed
 
-This is where the automated test infrastructure is. The most important file in this directory is `testbed.sh`. It is responsible for loading the simulator, the autopilot and the coav-control binary to run the test algorithms in the provided gazebo world test files. For more information about creating and adding new test cases, check [Testbed] (Testbed.md)
+This is where the automated test infrastructure is. The most important file in this directory is `testbed.sh`. It is responsible for loading the simulator, the autopilot and the coav-control binary to run the test algorithms in the provided gazebo world test files. For more information about creating and adding new test cases, check [[Testbed]].
 
 ## tests
 
@@ -93,7 +93,7 @@ This is where the library tools are located. There are two tools available in th
 * **coav-control** : This is the main tool of the library. It allows all Detectors and Avoidance Strategies to be executed, on real or simulated environment.
 * **vdebug** : Visual debug
 
-For more information about the tools, check [Tools] (Tools.md)
+For more information about the tools, check [[Tools]].
 
 ## utils
 
@@ -106,4 +106,4 @@ This is where the implementations of vehicles are. Right now the only supported 
 * **Gazebo QuadCopter** : Use gazebo to simulate the vehicle
 * **Mav QuadCopter** : Communicates to a MAVLink Vehicle
 
-For more information about vehicles, check [Vehicles] (Vehicles.md)
+For more information about vehicles, check [[Vehicles]].
