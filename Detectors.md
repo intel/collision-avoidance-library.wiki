@@ -6,7 +6,6 @@ The project provides four Detectors. Note that the prefix indicates the type of 
 
 * [Depth Image Obstacle Detector] (detectors#depth-image-obstacle-detector)
 * [Depth Image Polar Histogram Detector] (detectors#depth-image-polar-histogram-detector)
-* [Depth Image Simple Detector] (detectors#depth-image-simple-detector)
 * [Depth Image Straight Line Detector] (detectors#depth-image-straight-line-detector)
 
 Note that most detectors use the concept of readings density. This is used to reduce the effect cause by noise in the sensor input.
@@ -18,10 +17,6 @@ This detector will use the concept of reading blobs to find obstacles in the sen
 ## Depth Image Polar Histogram Detector
 
 This detector expects that the vehicle is going forward in the direction where the sensor is pointed. Given the sensor input, the detector will check the middle slice of the depth map and will divide it in multiple slices. A provided angle step defines the size of each slice. For each slice, the detector will check the density of readings that are bellow a provided distance threshold. If the minimum density is met, the detector will create an obstacle centered in that slice center, and its distance from the vehicle will be the minimum distance reading identified in that slice.
-
-## Depth Image Simple Detector
-
-This is the simplest form of Detector. Given the input from the sensor, this detector will check a square of 60x60 pixels centered at the center of the input depth map. If that region contains a threshold concentration of valid reading, the detector will create a single wall-like obstacle in front of the vehicle.
 
 ## Depth Image Straight Line Detector
 
