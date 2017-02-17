@@ -15,7 +15,6 @@ Collision Avoidance Library is a framework for testing and benchmark collision a
 * [Detectors] (Detectors)
     * [Depth Image Obstacle Detector] (detectors#depth-image-obstacle-detector)
     * [Depth Image Polar Histogram Detector] (detectors#depth-image-polar-histogram-detector)
-    * [Depth Image Simple Detector] (detectors#depth-image-simple-detector)
     * [Depth Image Straight Line Detector] (detectors#depth-image-straight-line-detector)
 * [Samples] (Samples)
 * [Sensors] (Sensors)
