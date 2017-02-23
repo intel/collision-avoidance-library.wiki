@@ -8,10 +8,6 @@ This is a quick guide to get the source, compile all the features and run a simu
 
 The project uses Gazebo as simulation environment, so it needs to be installed if that feature is desired. Check your distro for available packages for gazebo. If none is available, the last stable version can be obtained at [gazebosim.org] (http://gazebosim.org/).
 
-##### Download MAVLink Headers
-
-The project submodule `mavlink-vehicles` is dependent on MAVLink headers, so make sure it is available on the system. They are available at the project's [github page] (https://github.com/mavlink/mavlink).
-
 ##### Install Ardupilot
 
 The project supports Ardupilot and PX4 as autopilots. For this quick guide we will be using Ardupilot. The project is available at the project's [github page] (https://github.com/ArduPilot/ardupilot). Check Ardupilot's project wiki for instructions on how to build and install.
