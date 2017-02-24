@@ -12,19 +12,9 @@ The project uses Gazebo as simulation environment, so it needs to be installed i
 
 The project supports Ardupilot and PX4 as autopilots. For this quick guide we will be using Ardupilot. The project is available at the project's [github page] (https://github.com/ArduPilot/ardupilot). Check Ardupilot's project wiki for instructions on how to build and install.
 
-## Get the Source
+## Build and Install
 
-    git clone https://github.com/01org/collision-avoidance-library
-    git submodule update --init --recursive
-
-## Compiling
-
-The project use CMake as build system and does not support in-tree build. As such, create a separate folder before building.
-
-    mkdir build && cd $_
-    cmake -DWITH_REALSENSE=ON -DWITH_GAZEBO=ON -DWITH_VDEBUG=ON -DWITH_TOOLS=ON -DWITH_SAMPLES=ON ..
-    make -j4
-    make install
+Detailed instructions on how to build and install the project can be found in our [README](https://github.com/01org/collision-avoidance-library#build-and-install).
 
 ## Running the Simulation
 
