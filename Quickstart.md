@@ -16,7 +16,9 @@ The project supports Ardupilot and PX4 as autopilots. For this quick guide we wi
 
 ## Build and Install
 
-Detailed instructions on how to build and install the project can be found in our [README](https://github.com/01org/collision-avoidance-library#build-and-install).
+Detailed instructions on how to build and install the project can be found in our [README](https://github.com/01org/collision-avoidance-library#build-and-install). To be able to run
+simulations and automated tests, its necessary to enable Tools and Gazebo support during compiling,
+ so make sure that **`-DWITH_TOOLS=ON -DWITH_GAZEBO=ON`** is passed to `cmake`.
 
 ## Running the Simulation
 
