@@ -44,3 +44,4 @@ The simulation will start only gazebo server. To see the simulation in Gazebo's 
 
 ## Running Automated tests with TestBed
 
+See instructions on [[Testbed]].
