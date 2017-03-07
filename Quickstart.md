@@ -20,10 +20,21 @@ Detailed instructions on how to build and install the project can be found in ou
 simulations and automated tests, its necessary to enable Tools and Gazebo support during compiling,
  so make sure that **`-DWITH_TOOLS=ON -DWITH_GAZEBO=ON`** is passed to `cmake`.
 
-## Running the Simulation
+## Running Simulations
 
-The project provides a simple script to automate the process of running the autopilot, running gazebo, running coav-control and linking it all together. The script is called **coav-sim.sh** and can be found in the `testbed` directory.
-The following command will start a simulation using Gazebo RealSense and sensor, Simple Detector as detector, Stop Avoidance as avoidance strategy and Ardupilot as autopilot:
+The project provides a script to automate the process of running the autopilot, gazebo and running coav-control plus linking it all together. The script is called **coav-sim.sh** and can be found in the `testbed` directory.
+
+Arguments passed to coav-sim.sh will be provided to `coav-control` and the following table describes some environment variables that can be use to customize the execution.
+
+Environment Variable | Description
+-------------------- | -----------
+AUTOPILOT            | Defines which autopilot to use. Valid values are AP_APM and AP_PX4. Default is AP_PX4.
+APM_DIR              | Prefix path to use to call 'arducopter' when AP_APM is used. Default is empty.
+PX4_DIR              | Prefix path to use to run PX4 simulation. Default is $HOME/px4/Firmware.
+WORLD                | File name of the Gazebo environment (sdf file) that will be used in the simulation. Default is 'simple_obstacle.sdf'.
+LOGDIR               | Path to where to save log files. Default is \<script path\>/logs.
+
+The following command will start a simulation using Gazebo RealSense as sensor, Simple Detector as detector, Stop Avoidance as avoidance strategy and Ardupilot as autopilot:
 
     AUTOPILOT=AP_APM ./coav-sim.sh -a QC_STOP_AVOIDANCE -d DI_SIMPLE -s ST_GAZEBO_REALSENSE
 
