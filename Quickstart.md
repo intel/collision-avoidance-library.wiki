@@ -42,5 +42,5 @@ The simulation will start only gazebo server. To see the simulation in Gazebo's 
 
     gzclient
 
-
+## Running Automated tests with TestBed
 
