@@ -1,6 +1,13 @@
 # Quickstart Guide
 
-This is a quick guide to get the source, compile all the features and run a simulation.
+This is a quick guide to get the source, compile all the features and run a simulation. Our simulation environment were validated with the following revisions/releases:
+
+Software | Version
+--- | ---:
+Gazebo     | 8.0.0
+PX4        | 1.6.0-rc1
+ArduCopter | 3.4
+
 
 ## Install Pre-Requisites
 
