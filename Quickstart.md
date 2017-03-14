@@ -43,7 +43,7 @@ LOGDIR               | Path to where to save log files. Default is \<script path
 
 The following command will start a simulation using Gazebo RealSense as sensor, Simple Detector as detector, Stop Avoidance as avoidance strategy and Ardupilot as autopilot:
 
-    AUTOPILOT=AP_APM ./coav-sim.sh -a QC_STOP_AVOIDANCE -d DI_SIMPLE -s ST_GAZEBO_REALSENSE
+    AUTOPILOT=AP_APM ./coav-sim.sh -a QC_STOP_AVOIDANCE -d DI_POLAR_HIST -s ST_GAZEBO_REALSENSE
 
 The simulation will start only gazebo server. To see the simulation in Gazebo's graphical interface, open a separate terminal an run the command:
 
