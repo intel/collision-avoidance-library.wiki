@@ -4,9 +4,9 @@ Detectors are the algorithms responsible for interpreting the input from the sen
 
 The project provides four Detectors. Note that the prefix indicates the type of sensor the detector works with.
 
-* [Depth Image Obstacle Detector] (detectors#depth-image-obstacle-detector)
-* [Depth Image Polar Histogram Detector] (detectors#depth-image-polar-histogram-detector)
-* [Depth Image Straight Line Detector] (detectors#depth-image-straight-line-detector)
+* [Depth Image Obstacle Detector](detectors#depth-image-obstacle-detector)
+* [Depth Image Polar Histogram Detector](detectors#depth-image-polar-histogram-detector)
+* [Depth Image Straight Line Detector](detectors#depth-image-straight-line-detector)
 
 Note that most detectors use the concept of readings density. This is used to reduce the effect cause by noise in the sensor input.
 
