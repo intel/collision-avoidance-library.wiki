@@ -13,13 +13,13 @@ ArduCopter | 3.4
 
 ##### Install Gazebo
 
-The project uses Gazebo as simulation environment, so it needs to be installed if that feature is desired. Check your distro for available packages for gazebo. If none is available, the last stable version can be obtained at [gazebosim.org] (http://gazebosim.org/).
+The project uses Gazebo as simulation environment, so it needs to be installed if that feature is desired. Check your distro for available packages for gazebo. If none is available, the last stable version can be obtained at [gazebosim.org](http://gazebosim.org/).
 
 Besides Gazebo itself, our test infrastructure depends on two additional plugins in order to execute the simulation and automated testing: [Gazebo Sitl](https://github.com/01org/gazebo-sitl) and [Gazebo Realsense](https://github.com/01org/gazebo-realsense), so thoses will have to be properly installed as well. Please, follow the instructions of each project on how to do it.
 
 ##### Install Autopilot
 
-The project supports Ardupilot and PX4 as autopilots. For this quick guide we will be using Ardupilot. The project is available at the project's [github page] (https://github.com/ArduPilot/ardupilot). Check Ardupilot's project wiki for instructions on how to build and install.
+The project supports Ardupilot and PX4 as autopilots. For this quick guide we will be using Ardupilot. The project is available at the project's [github page](https://github.com/ArduPilot/ardupilot). Check Ardupilot's project wiki for instructions on how to build and install.
 
 ## Build and Install
 
