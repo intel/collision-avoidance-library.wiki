@@ -2,14 +2,14 @@
 
 This tutorial goes through all the components of the library with examples on how to develop custom sensors, detector, avoidance strategies and vehicles. It is a demonstration of the library features, but by no means is a representative of how a program must be developed. Custom versions of sensors and vehicles are likely to only be used by people working directly in the library code. Still, this tutorial demonstrates how to customize every part of the program flow.
 
-This tutorial assumes you've been through the [Basic Tutorial] (TutorialBasic) first. Every custom component developed here can be plugged directly into the flow explained in the Basic Tutorial without the need for replacing all the components at once.
+This tutorial assumes you've been through the [Basic Tutorial](TutorialBasic) first. Every custom component developed here can be plugged directly into the flow explained in the Basic Tutorial without the need for replacing all the components at once.
 
 ## Table of Content
-* [Writing a custom Sensor] (TutorialAdvanced#writing-a-custom-sensor)
-* [Writing a custom Vehicle] (TutorialAdvanced#writing-a-custom-vehicle)
-* [Writing a custom Detector] (TutorialAdvanced#writing-a-custom-detector)
-* [Writing a custom Avoidance Strategy] (TutorialAdvanced#writing-a-custom-avoidance-strategy)
-* [Wrapping it up] (TutorialAdvanced#wrapping-it-up)
+* [Writing a custom Sensor](TutorialAdvanced#writing-a-custom-sensor)
+* [Writing a custom Vehicle](TutorialAdvanced#writing-a-custom-vehicle)
+* [Writing a custom Detector](TutorialAdvanced#writing-a-custom-detector)
+* [Writing a custom Avoidance Strategy](TutorialAdvanced#writing-a-custom-avoidance-strategy)
+* [Wrapping it up](TutorialAdvanced#wrapping-it-up)
 
 ## Writing a custom Sensor
 
@@ -47,7 +47,7 @@ vector<uint16_t> &MyCamera::get_depth_buffer()
 }
 ```
 
-For variables and methods available for the DepthCamera class, check the class [header] (https://github.com/01org/collision-avoidance-library/blob/master/common/DepthCamera.hh).
+For variables and methods available for the DepthCamera class, check the class [header](https://github.com/01org/collision-avoidance-library/blob/master/common/DepthCamera.hh).
 
 ## Writing a custom Vehicle
 
@@ -100,7 +100,7 @@ void MyQuad::move_to(Pose destination)
 }
 ```
 
-For a more elaborate example, check the code of [MavQuadCopter] (https://github.com/01org/collision-avoidance-library/tree/master/vehicles), the class responsible for communicating with Mavlink vehicles.
+For a more elaborate example, check the code of [MavQuadCopter](https://github.com/01org/collision-avoidance-library/tree/master/vehicles), the class responsible for communicating with Mavlink vehicles.
 
 ## Writing a custom Detector
 
@@ -148,7 +148,7 @@ const vector<Obstacle> &MyDetector::detect()
 }
 ```
 
-Note that the obstacle uses polar coordinates as described [here] (https://github.com/01org/collision-avoidance-library/blob/master/common/common.hh#L36). For an example of a practical detector, check the source for [Obstacle Detector] (https://github.com/01org/collision-avoidance-library/blob/master/detection/DepthImagePolarHistDetector.cc).
+Note that the obstacle uses polar coordinates as described [here](https://github.com/01org/collision-avoidance-library/blob/master/common/common.hh#L36). For an example of a practical detector, check the source for [Obstacle Detector](https://github.com/01org/collision-avoidance-library/blob/master/detection/DepthImagePolarHistDetector.cc).
 
 ## Writing a custom Avoidance Strategy
 
@@ -182,11 +182,11 @@ void MyAvoidance::avoid(const std::vector<Obstacle> &detection)
 }
 ```
 
-For a more complex implementation of an avoidance strategy, check the source for [Quadcopter Shift Avoidance] (https://github.com/01org/collision-avoidance-library/blob/master/avoidance/QuadCopterShiftAvoidance.cc).
+For a more complex implementation of an avoidance strategy, check the source for [Quadcopter Shift Avoidance](https://github.com/01org/collision-avoidance-library/blob/master/avoidance/QuadCopterShiftAvoidance.cc).
 
 ## Wrapping it up
 
-This is a sample app that puts together all our custom classes an add them to the `main()` implementation of the [Basic Tutorial] (TutorialBasic).
+This is a sample app that puts together all our custom classes an add them to the `main()` implementation of the [Basic Tutorial](TutorialBasic).
 
 ```cpp
 #include <iostream>
