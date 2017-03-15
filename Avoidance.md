@@ -4,9 +4,9 @@ Avoidance strategies are the algorithms that will decide how the vehicle should 
 
 The project provides three Avoidance Strategies. Note that the prefix in the strategy name defines for what type of vehicle this avoidance can actuate.
 
-* [Quadcopter Shift Avoidance] (avoidance#quadcopter-shift-avoidance)
-* [Quadcopter Stop Avoidance] (avoidance#quadcopter-stop-avoidance)
-* [Quadcopter VFF Avoidance] (avoidance#quadcopter-vff-avoidance)
+* [Quadcopter Shift Avoidance](avoidance#quadcopter-shift-avoidance)
+* [Quadcopter Stop Avoidance](avoidance#quadcopter-stop-avoidance)
+* [Quadcopter VFF Avoidance](avoidance#quadcopter-vff-avoidance)
 
 ## Quadcopter Shift Avoidance
 
