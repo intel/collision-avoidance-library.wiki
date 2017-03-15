@@ -1,18 +1,18 @@
 # Code Structure
 
-* [avoidance] (Structure#avoidance) : Object Avoidance Strategies.
-* [cmake] (Structure#cmake): CMake dependency files.
-* [common] (Structure#common): Base code shared among the entire project.
-* [communication] (Structure#communication): Gazebo glue code.
-* [detection] (Structure#detection): Obstacle detection algorithms.
-* [modules] (Structure#modules): Project's submodules
-* [samples] (Structure#samples): Sample implementations
-* [simulation] (Structure#simulation): Gazebo model for Quadcopter + Realsense camera
-* [testbed] (Structure#testbed): Automated test infrastructure
-* [tests] (Structure#tests): Unit Tests
-* [tools] (Structure#tools): Library tools
-* [utils] (Structure#utils): Support code
-* [vehicles] (Structure#vehicles): Vehicles abstraction
+* [avoidance](Structure#avoidance) : Object Avoidance Strategies.
+* [cmake](Structure#cmake): CMake dependency files.
+* [common](Structure#common): Base code shared among the entire project.
+* [communication](Structure#communication): Gazebo glue code.
+* [detection](Structure#detection): Obstacle detection algorithms.
+* [modules](Structure#modules): Project's submodules
+* [samples](Structure#samples): Sample implementations
+* [simulation](Structure#simulation): Gazebo model for Quadcopter + Realsense camera
+* [testbed](Structure#testbed): Automated test infrastructure
+* [tests](Structure#tests): Unit Tests
+* [tools](Structure#tools): Library tools
+* [utils](Structure#utils): Support code
+* [vehicles](Structure#vehicles): Vehicles abstraction
 
 ## avoidance
 

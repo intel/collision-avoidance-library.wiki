@@ -5,13 +5,13 @@ This is a basic tutorial that demonstrates the basic flow of an app using the li
 An app will generally follow the following flow: First it will create a vehicle object that will be responsible for communication with our actual vehicle (real or simulated). Then, it will create a sensor object that represents the vehicle's sensor that should be used for detecting obstacles. With the sensor, it will instantiate the detector, which is responsible for reading and interpreting the sensor data. Finally, the detector result must be forwarded to a avoidance strategy, which will use that data plus the vehicle object to maneuver the vehicle.
 
 ## Table of Content
-* [Program Skeleton] (TutorialBasic#program-skeleton)
-* [Loading a Vehicle] (TutorialBasic#loading-a-vehicle)
-* [Loading a Sensor] (TutorialBasic#loading-a-sensor)
-* [Loading a Detector] (TutorialBasic#loading-a-detector)
-* [Loading an Avoidance Strategy] (TutorialBasic#loading-an-avoidance-strategy)
-* [Putting it all Together] (TutorialBasic#putting-it-all-together)
-* [The Final App] (TutorialBasic#the-final-app)
+* [Program Skeleton](TutorialBasic#program-skeleton)
+* [Loading a Vehicle](TutorialBasic#loading-a-vehicle)
+* [Loading a Sensor](TutorialBasic#loading-a-sensor)
+* [Loading a Detector](TutorialBasic#loading-a-detector)
+* [Loading an Avoidance Strategy](TutorialBasic#loading-an-avoidance-strategy)
+* [Putting it all Together](TutorialBasic#putting-it-all-together)
+* [The Final App](TutorialBasic#the-final-app)
 
 ## Program Skeleton
 
@@ -101,7 +101,7 @@ This will initialize the RealSense depth sensor to a 640x480 resolution at 30fps
 
 ## Loading a Detector
 
-For this tutorial we will be using the *Depth Image Obstacle Detector*, which is a detector based on blob identification in the sensor data. For a list of available detectors and their descriptions, check [Detectors] (Detectors).
+For this tutorial we will be using the *Depth Image Obstacle Detector*, which is a detector based on blob identification in the sensor data. For a list of available detectors and their descriptions, check [Detectors](Detectors).
 
 First we add the appropriate header:
 
@@ -119,7 +119,7 @@ The second parameter is the threshold in meters. Any sensor readings above that 
 
 ## Loading an Avoidance Strategy
 
-For this tutorial we will be using the *Quadcopter Stop Stop Avoidance* strategy. For a list of available avoidance strategies, check [Avoidance Strategies] (Avoidance)
+For this tutorial we will be using the *Quadcopter Stop Stop Avoidance* strategy. For a list of available avoidance strategies, check [Avoidance Strategies](Avoidance)
 
 First we add the appropriate header:
 
