@@ -2,7 +2,7 @@
 
 Detectors are the algorithms responsible for interpreting the input from the sensors and create Obstacle objects that can be interpreted by the avoidance strategies.
 
-The project provides four Detectors. Note that the prefix indicates the type of sensor the detector works with.
+The project provides three Detectors. Note that the prefix indicates the type of sensor the detector works with.
 
 * [Depth Image Obstacle Detector](detectors#depth-image-obstacle-detector)
 * [Depth Image Polar Histogram Detector](detectors#depth-image-polar-histogram-detector)
