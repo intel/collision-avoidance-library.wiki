@@ -2,11 +2,10 @@
 
 Detectors are the algorithms responsible for interpreting the input from the sensors and create Obstacle objects that can be interpreted by the avoidance strategies.
 
-The project provides three Detectors. Note that the prefix indicates the type of sensor the detector works with.
+The project provides two Detectors. Note that the prefix indicates the type of sensor the detector works with.
 
 * [Depth Image Obstacle Detector](detectors#depth-image-obstacle-detector)
 * [Depth Image Polar Histogram Detector](detectors#depth-image-polar-histogram-detector)
-* [Depth Image Straight Line Detector](detectors#depth-image-straight-line-detector)
 
 Note that most detectors use the concept of readings density. This is used to reduce the effect cause by noise in the sensor input.
 
@@ -17,7 +16,3 @@ This detector will use the concept of reading blobs to find obstacles in the sen
 ## Depth Image Polar Histogram Detector
 
 This detector expects that the vehicle is going forward in the direction where the sensor is pointed. Given the sensor input, the detector will check the middle slice of the depth map and will divide it in multiple slices. A provided angle step defines the size of each slice. For each slice, the detector will check the density of readings that are bellow a provided distance threshold. If the minimum density is met, the detector will create an obstacle centered in that slice center, and its distance from the vehicle will be the minimum distance reading identified in that slice.
-
-## Depth Image Straight Line Detector
-
-This detector downsamples the input data, grouping the readings for a given region and replacing them by the smallest reading in that group. For each downsampled reading, it creates an obstacle centered at the collapsed region coordinates and with the distance from the vehicle given by the downsampled reading.
